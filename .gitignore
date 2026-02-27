@@ -17,7 +17,8 @@
 /experimental/libbox/*.nupkg
 .DS_Store
 /config.d/
-/venv/
+/venv/\
 CLAUDE.md
 AGENTS.md
+/docs/sing-box-cloc.txt
 /.claude/
